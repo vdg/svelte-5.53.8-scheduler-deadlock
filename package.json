@@ -1,0 +1,13 @@
+{
+  "name": "svelte-5.53.8-scheduler-deadlock",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.0.0",
+    "svelte": "5.53.8",
+    "vite": "^6.0.0"
+  }
+}
